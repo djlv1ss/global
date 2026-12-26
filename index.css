@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mint: #8dd3bb;
+  --color-mint-hover: #7bc7ad;
+  --color-mint-soft: #cdeae1;
+  --color-mint-tint: #ebf6f2;
+  --color-forest: #112211;
+  --color-forest-muted: #3d4f3d;
+  --color-forest-subtle: #667566;
+  --color-surface: #ffffff;
+  --color-canvas: #fafbfc;
+  --color-line: #e2e8e5;
+  --color-coral: #ff8682;
+
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-forest);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.golobe-card-shadow {
+  box-shadow: 0 4px 16px rgba(17, 34, 17, 0.05);
+}
+
+.golobe-search-shadow {
+  box-shadow: 0 12px 32px rgba(141, 211, 187, 0.18), 0 4px 16px rgba(17, 34, 17, 0.06);
+}
+
+.golobe-review-shadow {
+  box-shadow: 20px 20px 0px rgba(141, 211, 187, 0.4);
+}

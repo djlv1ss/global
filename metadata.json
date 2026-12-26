@@ -1,0 +1,6 @@
+{
+  "name": "Golobe — Sayohat Agentligi",
+  "description": "Parvozlar va mehmonxonalarni qidirish, taqqoslash va band qilish uchun zamonaviy sayohat platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
